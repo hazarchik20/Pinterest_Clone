@@ -1,0 +1,11 @@
+@pinterest_api_HostAddress = http://localhost:5067
+
+GET {{pinterest_api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{pinterest_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
