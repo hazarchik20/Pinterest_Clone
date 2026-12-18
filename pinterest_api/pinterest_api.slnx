@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="Aplication/Aplication.csproj" />
+  <Project Path="Application/Application.csproj" Id="52b275a5-bc1e-4ff1-8128-af7dbbc5d538" />
   <Project Path="Domain/Domain.csproj" />
   <Project Path="Infrastructure/Infrastructure.csproj" />
   <Project Path="pinterest_api/pinterest_api.csproj" />

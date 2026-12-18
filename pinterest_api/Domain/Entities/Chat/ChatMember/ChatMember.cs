@@ -1,7 +1,4 @@
-﻿using Microsoft.VisualBasic;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Domain.Entities.User;
 
 namespace Domain.Entities.Chat.ChatMember
 {
@@ -9,7 +6,7 @@ namespace Domain.Entities.Chat.ChatMember
     {
         public Guid Id { get; set; }
 
-        public Guid ConversationId { get; set; }
+        public Guid ChatId { get; set; }
         public Chat Chat { get; set; } = null!;
 
         public Guid UserId { get; set; }
@@ -17,7 +14,6 @@ namespace Domain.Entities.Chat.ChatMember
 
         public DateTime JoinedAt { get; set; }
         public DateTime? LeftAt { get; set; }
-
         public DateTime? LastReadAt { get; set; }
 
         public bool IsAdmin { get; set; }
