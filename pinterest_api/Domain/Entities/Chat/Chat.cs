@@ -1,7 +1,5 @@
-﻿using Domain.Entities.Message;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Domain.Entities.Chat.ChatMember;
+using Domain.Entities.Message;
 
 namespace Domain.Entities.Chat
 {
@@ -17,10 +15,7 @@ namespace Domain.Entities.Chat
         public DateTime CreatedAt { get; set; }
         public DateTime? LastMessageAt { get; set; }
 
-        public ICollection<ChatMember.ChatMember> Members { get; set; }
-            = new List<ChatMember.ChatMember>();
-
-        public ICollection<Message.Message> Messages { get; set; }
-            = new List<Message.Message>();
+        public ICollection<ChatMember.ChatMember> Members { get; set; } = new List<ChatMember.ChatMember>();
+        public ICollection<Message.Message> Messages { get; set; } = new List<Message.Message>();
     }
 }

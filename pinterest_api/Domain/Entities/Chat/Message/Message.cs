@@ -1,7 +1,5 @@
-﻿using Microsoft.VisualBasic;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Domain.Entities.Chat;
+using Domain.Entities.User;
 
 namespace Domain.Entities.Message
 {
@@ -13,11 +11,10 @@ namespace Domain.Entities.Message
 
         public DateTime SentAt { get; set; }
         public DateTime? EditedAt { get; set; }
-
         public bool IsDeleted { get; set; }
 
-        public Guid ConversationId { get; set; }
-        public Chat.Chat Conversation { get; set; } = null!;
+        public Guid ChatId { get; set; }
+        public Chat.Chat Chat { get; set; } = null!;
 
         public Guid SenderId { get; set; }
         public User.User Sender { get; set; } = null!;

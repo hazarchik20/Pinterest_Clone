@@ -1,7 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Net.NetworkInformation;
-using System.Text;
+﻿using Domain.Entities.Board.BoardPin;
+using Domain.Entities.Pin.Comment;
+using Domain.Entities.Pin.PinLike;
+using Domain.Entities.Pin.PinTag;
+using Domain.Entities.User;
 
 namespace Domain.Entities.Pin
 {
@@ -24,9 +25,8 @@ namespace Domain.Entities.Pin
         public User.User User { get; set; } = null!;
 
         public ICollection<Comment.Comment> Comments { get; set; } = new List<Comment.Comment>();
-        //public ICollection<PinLike> Likes { get; set; } = new List<PinLike>();
-
-        public ICollection<Board.BoardPin.BoardPin> BoardPins { get; set; } = new List<Board.BoardPin.BoardPin>();
-        //public ICollection<PinTag> PinTags { get; set; } = new List<PinTag>();
+        public ICollection<PinLike.PinLike> Likes { get; set; } = new List<PinLike.PinLike>();
+        public ICollection<BoardPin> BoardPins { get; set; } = new List<BoardPin>();
+        public ICollection<PinTag.PinTag> PinTags { get; set; } = new List<PinTag.PinTag>();
     }
 }

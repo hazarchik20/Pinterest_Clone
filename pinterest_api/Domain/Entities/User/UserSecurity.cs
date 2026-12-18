@@ -1,11 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Domain.Entities.User
+﻿namespace Domain.Entities.User
 {
     public class UserSecurity
     {
+        public Guid Id { get; set; }
+
         public Guid UserId { get; set; }
 
         public bool TwoFactorEnabled { get; set; }
