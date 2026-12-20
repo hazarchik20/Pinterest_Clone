@@ -5,7 +5,7 @@ using System.Text;
 namespace Aplication.Abstraction.Persistance.User.Notification
 {
     using Application.Abstractions.Persistence;
-    using Domain.Entities.Notification;
+    using Domain.Entities.User.Notification;
 
     public interface INotificationRepository : IRepositoryBase<Notification>
     {

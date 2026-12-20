@@ -1,5 +1,4 @@
 ﻿using Domain.Entities.Chat.ChatMember;
-using Domain.Entities.Message;
 
 namespace Domain.Entities.Chat
 {

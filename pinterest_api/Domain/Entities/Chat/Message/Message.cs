@@ -1,7 +1,7 @@
 ﻿using Domain.Entities.Chat;
 using Domain.Entities.User;
 
-namespace Domain.Entities.Message
+namespace Domain.Entities.Chat.Message
 {
     public class Message
     {
@@ -14,7 +14,7 @@ namespace Domain.Entities.Message
         public bool IsDeleted { get; set; }
 
         public Guid ChatId { get; set; }
-        public Chat.Chat Chat { get; set; } = null!;
+        public Chat Chat { get; set; } = null!;
 
         public Guid SenderId { get; set; }
         public User.User Sender { get; set; } = null!;

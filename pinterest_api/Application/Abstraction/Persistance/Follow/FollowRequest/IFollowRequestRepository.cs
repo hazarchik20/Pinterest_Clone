@@ -5,7 +5,7 @@ using System.Text;
 namespace Aplication.Abstraction.Persistance.Follow.FollowRequest
 {
     using Application.Abstractions.Persistence;
-    using Domain.Entities.FollowRequest;
+    using Domain.Entities.Follow.FollowRequest;
 
     public interface IFollowRequestRepository : IRepositoryBase<FollowRequest>
     {

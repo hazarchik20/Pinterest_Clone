@@ -1,6 +1,6 @@
 ﻿using Domain.Entities.User;
 
-namespace Domain.Entities.FollowRequest
+namespace Domain.Entities.Follow.FollowRequest
 {
     public class FollowRequest
     {

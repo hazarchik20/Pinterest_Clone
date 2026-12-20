@@ -5,7 +5,7 @@ using System.Text;
 namespace Aplication.Abstraction.Persistance.User.UserBlock
 {
     using Application.Abstractions.Persistence;
-    using Domain.Entities.UserBlock;
+    using Domain.Entities.User.UserBlock;
 
     public interface IUserBlockRepository : IRepositoryBase<UserBlock>
     {
