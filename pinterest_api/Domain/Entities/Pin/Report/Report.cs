@@ -1,7 +1,7 @@
 ﻿using Domain.Entities.Pin;
 using Domain.Entities.User;
 
-namespace Domain.Entities.Report
+namespace Domain.Entities.Pin.Report
 {
     public class Report
     {
@@ -22,6 +22,6 @@ namespace Domain.Entities.Report
         public User.User? ReportedUser { get; set; }
 
         public Guid? PinId { get; set; }
-        public Pin.Pin? Pin { get; set; }
+        public Pin? Pin { get; set; }
     }
 }

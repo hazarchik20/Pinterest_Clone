@@ -5,7 +5,7 @@ using System.Text;
 namespace Aplication.Abstraction.Persistance.Chat.Message
 {
     using Application.Abstractions.Persistence;
-    using Domain.Entities.Message;
+    using Domain.Entities.Chat.Message;
 
     public interface IMessageRepository : IRepositoryBase<Message>
     {

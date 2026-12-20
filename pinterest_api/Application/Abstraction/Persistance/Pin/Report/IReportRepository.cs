@@ -5,7 +5,7 @@ using System.Text;
 namespace Aplication.Abstraction.Persistance.Pin.Report
 {
     using Application.Abstractions.Persistence;
-    using Domain.Entities.Report;
+    using Domain.Entities.Pin.Report;
 
     public interface IReportRepository : IRepositoryBase<Report>
     {

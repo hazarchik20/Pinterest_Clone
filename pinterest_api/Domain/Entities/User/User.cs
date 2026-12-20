@@ -1,14 +1,13 @@
 ﻿using Domain.Entities.Board;
 using Domain.Entities.Chat.ChatMember;
-using Domain.Entities.Message;
+using Domain.Entities.Chat.Message;
 using Domain.Entities.Pin;
 using Domain.Entities.Pin.Comment;
 using Domain.Entities.Pin.PinLike;
-using Domain.Entities.UserBlock;
 using Domain.Entities.Follow;
-using Domain.Entities.FollowRequest;
-using Domain.Entities.Notification;
-using Domain.Entities.Report;
+using Domain.Entities.Follow.FollowRequest;
+
+using Domain.Entities.Pin.Report;
 
 namespace Domain.Entities.User
 {
@@ -49,17 +48,17 @@ namespace Domain.Entities.User
         public ICollection<Comment> Comments { get; set; } = new List<Comment>();
 
         public ICollection<ChatMember> ChatMemberships { get; set; } = new List<ChatMember>();
-        public ICollection<Message.Message> Messages { get; set; } = new List<Message.Message>();
+        public ICollection<Message> Messages { get; set; } = new List<Message>();
 
         public ICollection<Notification.Notification> Notifications { get; set; } = new List<Notification.Notification>();
 
         public ICollection<UserBlock.UserBlock> BlockedUsers { get; set; } = new List<UserBlock.UserBlock>();
         public ICollection<UserBlock.UserBlock> BlockedByUsers { get; set; } = new List<UserBlock.UserBlock>();
 
-        public ICollection<FollowRequest.FollowRequest> SentFollowRequests { get; set; } = new List<FollowRequest.FollowRequest>();
-        public ICollection<FollowRequest.FollowRequest> ReceivedFollowRequests { get; set; } = new List<FollowRequest.FollowRequest>();
+        public ICollection<FollowRequest> SentFollowRequests { get; set; } = new List<FollowRequest>();
+        public ICollection<FollowRequest> ReceivedFollowRequests { get; set; } = new List<FollowRequest>();
 
-        public ICollection<Report.Report> SubmittedReports { get; set; } = new List<Report.Report>();
-        public ICollection<Report.Report> ReportsAgainstUser { get; set; } = new List<Report.Report>();
+        public ICollection<Report> SubmittedReports { get; set; } = new List<Report>();
+        public ICollection<Report> ReportsAgainstUser { get; set; } = new List<Report>();
     }
 }

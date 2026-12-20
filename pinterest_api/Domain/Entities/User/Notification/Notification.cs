@@ -1,7 +1,7 @@
 ﻿using Domain.Entities.Pin;
 using Domain.Entities.User;
 
-namespace Domain.Entities.Notification
+namespace Domain.Entities.User.Notification
 {
     public class Notification
     {
@@ -17,7 +17,7 @@ namespace Domain.Entities.Notification
 
         // Користувач, який отримує сповіщення.
         public Guid UserId { get; set; }
-        public User.User User { get; set; } = null!;
+        public User User { get; set; } = null!;
 
         // Користувач, який спричинив подію.
         public Guid? ActorId { get; set; }

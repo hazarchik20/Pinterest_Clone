@@ -29,5 +29,6 @@
 	</ItemGroup>
 	<ItemGroup>
 	  <Folder Include="Configuration\" />
+	  <Folder Include="Repositories\Board\" />
 	</ItemGroup>
 </Project>
